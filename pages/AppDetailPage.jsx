@@ -6,7 +6,7 @@ import { useApplications } from '../src/ApplicationContext';
 
 export default function ApplicationDetailPage() {
 
-    const { id } = useParams();
+	const { id } = useParams();
 	const { applications, loading, error } = useApplications();
 
 	if (loading) return <p className="loading">Loading…</p>;
@@ -14,7 +14,7 @@ export default function ApplicationDetailPage() {
 
 	const application = applications.find((item) => item.id === id);
 
-    	if (!application) {
+	if (!application) {
 		return (
 			<div className="empty">
 				<p>No application with that id.</p>
@@ -26,14 +26,17 @@ export default function ApplicationDetailPage() {
 	}
 
 
-    	return (
+	return (
 		<>
 			<div className="page-head">
 				<Link className="back-link" to="/">
 					← All applications
 				</Link>
+				<span className="spacer" />
+				<Link className="btn" to={`/applications/${application.id}/edit`}>
+					Edit
+				</Link>
 			</div>
-
 			<article className="panel">
 				<div className="page-head">
 					<div>
