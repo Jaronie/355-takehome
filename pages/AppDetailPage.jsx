@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
-import StatusBadge from 'src/components/StatusBadge';
-import useApplications from './hooks/useApplications';
-import { formatDate } from './statuses';
+import StatusBadge from '../src/components/StatusBadge';
+import { formatDate } from '../src/statuses';
+import { useApplications } from '../src/ApplicationContext';
+
 
 export default function ApplicationDetailPage() {
 

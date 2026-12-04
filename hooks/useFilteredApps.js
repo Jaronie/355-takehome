@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { byNewest } from '../statuses';
+import { byNewest } from '../src/statuses';
 
 /**
  * Applications narrowed by status and search text, newest first.

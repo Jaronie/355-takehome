@@ -1,9 +1,10 @@
-import SummaryBar from 'src/components/SummaryBar';
-import FilterBar from 'src/components/FilterBar';
-import JobList from 'src/components/JobList';
-import useApplications from '../hooks/useApp';
+import SummaryBar from '../src/components/SummaryBar';
+import FilterBar from '../src/components/FilterBar';
+import JobList from '../src/components/List';
+import { useApplications } from '../src/ApplicationContext';
 import useFilterParams from '../hooks/useFilterParams';
 import useFilteredApplications from '../hooks/useFilteredApps';
+
 
 export default function ApplicationsPage() {
 	const { applications, loading, error } = useApplications();
