@@ -1,8 +1,8 @@
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
-import ApplicationsPage from './pages/ApplicationsPage';
-import ApplicationDetailPage from './pages/ApplicationDetailPage';
-import NotFoundPage from './pages/NotFoundPage';
+import ApplicationsPage from '/pages/AppPage';
+import ApplicationDetailPage from '/pages/AppDetailPage';
+import NotFoundPage from '/pages/NotFoundPage';
 
 export default function App() {
 	return (
